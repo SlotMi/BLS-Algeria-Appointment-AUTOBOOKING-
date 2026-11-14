@@ -1,0 +1,36 @@
+# Project metadata
+[tool.poetry]
+name = "bls-algeria-appointment-bot"
+version = "1.0.0"
+description = "BLS Algeria Appointment Bot - Automated slot detection and booking for BLS Spain Algeria visa centers (Algiers and Oran)."
+authors = ["SoftwaresHug"]
+license = "MIT"
+readme = "README.md"
+keywords = ["bls", "bls-algeria", "bls-appointment-bot", "visa-appointment-bot", "autobooking"]
+
+# URLs
+[tool.poetry.urls]
+repository = "https://github.com/SoftwaresHug/BLS-Algeria-Appointment-AUTOBOOKING-"
+homepage = "https://github.com/SoftwaresHug/BLS-Algeria-Appointment-AUTOBOOKING-"
+
+# Build System
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+# Dependencies
+[tool.poetry.dependencies]
+python = "^3.9"
+playwright = "^1.43.0"
+playwright-stealth = "^1.0.6"
+twilio = "^9.0.4"
+tqdm = "^4.66.2"
+
+[tool.poetry.dev-dependencies]
+flake8 = "^7.0.0"
+black = "^24.4.2"
+
+#Entry points
+[tool.poetry.scripts]
+bls-algeria-bot = "BLS_appointment_bot.main:main"
+bls-appointment-bot = "BLS_appointment_bot.main:main"

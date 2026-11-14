@@ -1,0 +1,39 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+poetry.lock
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# IDEs/Build Tools
+.idea/
+.vscode/
+build/
+
+# Virtual Environments
+.venv/
+env/
+venv/
+
+# Logs
+*.log
+app.log
+
+# Sensitive local config override (if used)
+config.local.ini
